@@ -1,0 +1,6 @@
+{
+  "name": "Team Utilization Tracker",
+  "description": "Monitor and analyze daily team utilization based on ticketing and non-ticketing efforts, track overtime hours, calculate efficiency trends, and export weekly reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
